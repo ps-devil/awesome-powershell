@@ -110,6 +110,7 @@ It includes a command-line shell and an associated scripting language.
 * [PSDepend](https://github.com/RamblingCookieMonster/PSDepend/) - PowerShell Dependency Handler
 * [PSScriptTools](https://github.com/jdhitsolutions/PSScriptTools) - A set of of PowerShell functions you might use to enhance your own functions and scripts or to facilitate working in the console.
 * [zoxide](https://github.com/ajeetdsouza/zoxide) - A better way to navigate your filesystem. Written in Rust, cross-shell, and much faster than other autojumpers.
+* [onefile-tools](https://github.com/ps-devil/onefile-tools) - Single-file, zero-dependency Windows tools: CSV change watching, historical FX rates, and tamper-evident audit logging, each with verbatim QA logs.
 
 ## Communities
 
